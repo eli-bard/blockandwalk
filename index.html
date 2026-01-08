@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliBlock MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>EliBlock MVP</h1>
+        <div id="game-info"></div>
+        <canvas id="gameCanvas" width="450" height="450"></canvas>
+        <div class="controls">
+            <button id="modeToggleBtn">Modo: Mover</button>
+            <button id="orientationToggleBtn" style="display: none;">Orientação: Horizontal</button>
+            <button id="resetBtn">Reiniciar Jogo</button>
+        </div>
+        <p class="instructions">
+            Clique no tabuleiro para mover ou posicionar barreira.<br>
+            Aperte "Modo" para alternar entre mover e colocar barreiras.<br>
+            Aperte "Orientação" (no modo barreira) para alternar entre horizontal e vertical.
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

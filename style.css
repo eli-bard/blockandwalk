@@ -1,0 +1,70 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f7f6; /* Fundo suave */
+    color: #333;
+}
+
+.game-container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+#game-info {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #34495e;
+}
+
+canvas {
+    border: 3px solid #2c3e50;
+    background-color: #e0ac69; /* Cor de madeira para o tabuleiro */
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.controls button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95em;
+    transition: background-color 0.2s ease;
+}
+
+.controls button:hover {
+    background-color: #2980b9;
+}
+
+.controls button:active {
+    background-color: #21618c;
+}
+
+.controls button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.instructions {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    margin-top: 20px;
+    line-height: 1.5;
+}
